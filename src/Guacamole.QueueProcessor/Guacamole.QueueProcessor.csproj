@@ -24,6 +24,7 @@
 
   <ItemGroup>
     <!-- Core Extensions -->
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions"
       Version="10.0.14" />
     <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions"
