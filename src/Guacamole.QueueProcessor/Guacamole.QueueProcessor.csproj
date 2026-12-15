@@ -24,6 +24,7 @@
 
   <ItemGroup>
     <!-- Core Extensions -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions"
       Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Resilience" Version="11.1.0" />
