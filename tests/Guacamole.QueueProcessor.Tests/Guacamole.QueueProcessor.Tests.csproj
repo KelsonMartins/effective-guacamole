@@ -11,7 +11,7 @@
   <ItemGroup>
     <PackageReference Include="TUnit" Version="1.94.0" />
     <PackageReference Include="NSubstitute" Version="6.2.0" />
-    <PackageReference Include="FluentAssertions" Version="8.11.0" />
+    <PackageReference Include="FluentAssertions" Version="8.12.1" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.1" />
